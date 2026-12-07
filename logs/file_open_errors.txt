@@ -386,3 +386,105 @@ remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
 
 
 
+Error while opening the NWB file for `d3089a50-9a1e-4bc6-8832-029280f0f06a` (dandiset ID 000100, path sub-12345/sub-12345.nwb, URL https://ember-open-data.s3.amazonaws.com/blobs/d30/89a/d3089a50-9a1e-4bc6-8832-029280f0f06a)!
+
+<class '__main__._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 147, in assess
+    raise _exception_like(type_name, message, details)
+_PermanentHTTPError: Error getting file length: 404 Not Found
+Raised in the child process:
+Traceback (most recent call last):
+  File "/workspace/code/update.py", line 119, in open_and_inspect
+    nwbfile, _io = dandi_cache.nwb.open_nwbfile(url, path)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 171, in open_nwbfile
+    h5py_file, _remote_file = open_hdf5(url)
+                              ~~~~~~~~~^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+
+Error while opening the NWB file for `f3f0e9ff-2de7-4eee-9433-1a8c0167b4a3` (dandiset ID 000133, path sub-mouse1/sub-mouse1_ses-Session1_ecephys.nwb, URL https://ember-open-data.s3.amazonaws.com/blobs/f3f/0e9/f3f0e9ff-2de7-4eee-9433-1a8c0167b4a3)!
+
+<class '__main__._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 147, in assess
+    raise _exception_like(type_name, message, details)
+_PermanentHTTPError: Error getting file length: 404 Not Found
+Raised in the child process:
+Traceback (most recent call last):
+  File "/workspace/code/update.py", line 119, in open_and_inspect
+    nwbfile, _io = dandi_cache.nwb.open_nwbfile(url, path)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 171, in open_nwbfile
+    h5py_file, _remote_file = open_hdf5(url)
+                              ~~~~~~~~~^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+
+Error while opening the NWB file for `fed27353-52ab-437f-936c-a14f08f95c41` (dandiset ID 000133, path sub-mouse1/sub-mouse1_ses-Session2_ecephys.nwb, URL https://ember-open-data.s3.amazonaws.com/blobs/fed/273/fed27353-52ab-437f-936c-a14f08f95c41)!
+
+<class '__main__._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 147, in assess
+    raise _exception_like(type_name, message, details)
+_PermanentHTTPError: Error getting file length: 404 Not Found
+Raised in the child process:
+Traceback (most recent call last):
+  File "/workspace/code/update.py", line 119, in open_and_inspect
+    nwbfile, _io = dandi_cache.nwb.open_nwbfile(url, path)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 171, in open_nwbfile
+    h5py_file, _remote_file = open_hdf5(url)
+                              ~~~~~~~~~^^^^^
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/nwb.py", line 136, in open_hdf5
+    remote_file = remfile.File(url=url)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+

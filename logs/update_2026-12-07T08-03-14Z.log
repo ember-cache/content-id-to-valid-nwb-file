@@ -1,0 +1,723 @@
+2026-12-07T08:03:14Z INFO Logging to /tmp/logs/update_2026-12-07T08-03-14Z.log.
+2026-12-07T08:03:14Z INFO Update content-id-to-valid-nwb-file (base directory /tmp).
+2026-12-07T08:03:16Z INFO Processing 704 items (3000 already recorded).
+2026-12-07T08:03:18Z INFO [1/704] d09ee08d-f98e-4e27-9e18-bd0178fd80ad: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:03:21Z INFO [2/704] d0c68c86-6ae0-4860-8cd6-ed9e60ddf83e: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:03:24Z INFO [3/704] d0da63e7-06ec-4521-a67a-342262734ffc: not valid; 2.9 s; peak memory 117 MiB.
+2026-12-07T08:03:27Z INFO [4/704] d11951f5-4d82-47e8-9341-4133d7d5abc1: not valid; 3.1 s; peak memory 117 MiB.
+2026-12-07T08:03:29Z INFO [5/704] d123b925-6adf-44b4-af79-9ef038ee00fb: not valid; 2.2 s; peak memory 117 MiB.
+2026-12-07T08:03:31Z INFO [6/704] d124d2c1-fa40-4ca6-afe5-342841df304b: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:03:34Z INFO [7/704] d12875a3-f8ee-4174-be17-7203734c1f44: not valid; 2.6 s; peak memory 117 MiB.
+2026-12-07T08:03:37Z INFO [8/704] d13d84c9-e46a-4f0f-b3cd-3efc945beda1: not valid; 2.6 s; peak memory 117 MiB.
+2026-12-07T08:03:39Z INFO [9/704] d14dad54-9c5f-4265-8fc5-3095dc749db5: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:03:42Z INFO [10/704] d165f58d-7163-4692-a503-ff6c3a900002: not valid; 2.7 s; peak memory 117 MiB.
+2026-12-07T08:03:43Z INFO [11/704] d166843f-4cf3-4e36-8d48-307d3cdd133d: not valid; 1.6 s; peak memory 117 MiB.
+2026-12-07T08:03:46Z INFO [12/704] d17c9734-f3e0-47f9-93af-a94198a3c239: not valid; 2.6 s; peak memory 117 MiB.
+2026-12-07T08:03:49Z INFO [13/704] d1851c24-9955-45fa-b630-6d5468c87b86: not valid; 2.8 s; peak memory 117 MiB.
+2026-12-07T08:03:51Z INFO [14/704] d186dab5-d096-4769-9cbe-a40829d24ea1: not valid; 2.4 s; peak memory 117 MiB.
+2026-12-07T08:03:54Z INFO [15/704] d18fc529-81ec-4b95-98a8-1c2995086c87: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:03:56Z INFO [16/704] d198b08c-b0ff-422d-8703-891942c0d026: not valid; 2.4 s; peak memory 117 MiB.
+2026-12-07T08:03:58Z INFO [17/704] d1a2c14a-fb89-4950-a051-7069ff6af7c7: not valid; 2.3 s; peak memory 117 MiB.
+2026-12-07T08:04:01Z INFO [18/704] d1bc52bf-34e4-4724-b0ff-c2bf88e7230f: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:04:04Z INFO [19/704] d1c612d0-8ea6-4705-a124-a51f87522251: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:04:06Z INFO [20/704] d1caaa4d-7a8b-4224-8be9-947f441d567a: not valid; 2.6 s; peak memory 117 MiB.
+2026-12-07T08:04:09Z INFO [21/704] d1d05ed6-54c3-475f-8e55-3bb74a38aaf0: not valid; 2.6 s; peak memory 117 MiB.
+2026-12-07T08:04:11Z INFO [22/704] d1f5f735-87be-4547-a946-6f35e7bfbb40: not valid; 1.8 s; peak memory 117 MiB.
+2026-12-07T08:04:13Z INFO [23/704] d1fbeeaf-26d5-4de9-bf1e-84a171258684: not valid; 2.8 s; peak memory 117 MiB.
+2026-12-07T08:04:16Z INFO [24/704] d203a814-1aef-46b4-a9af-2cfcfe0139c7: not valid; 2.7 s; peak memory 117 MiB.
+2026-12-07T08:04:18Z INFO [25/704] d226f803-fed8-4d30-bd86-b9844c91f840: not valid; 2.3 s; peak memory 117 MiB.
+2026-12-07T08:04:21Z INFO [26/704] d2347323-56de-4c94-a6aa-db7f809a7e95: not valid; 2.4 s; peak memory 117 MiB.
+2026-12-07T08:04:23Z INFO [27/704] d23f38ec-729a-4944-ac99-0d13e995e6ae: not valid; 2.3 s; peak memory 117 MiB.
+2026-12-07T08:04:25Z INFO [28/704] d256b015-eb3c-4682-a10d-210ae1d3e537: not valid; 2.2 s; peak memory 117 MiB.
+2026-12-07T08:04:28Z INFO [29/704] d25800b6-edf9-4c73-89d1-998d7a4b2058: not valid; 2.4 s; peak memory 117 MiB.
+2026-12-07T08:04:30Z INFO [30/704] d269619a-7b48-4e9b-8c47-d67f5e04fa0d: not valid; 2.6 s; peak memory 117 MiB.
+2026-12-07T08:04:31Z INFO [31/704] d28a420e-213c-4aca-ada4-24fa291f157b: valid; 0.7 s; peak memory 117 MiB.
+2026-12-07T08:04:34Z INFO [32/704] d2c3a9f3-2bee-4540-8ad8-8cd7bea11ba7: not valid; 3.0 s; peak memory 117 MiB.
+2026-12-07T08:04:37Z INFO [33/704] d2dc6e76-e87d-48fd-8c83-e2528135aa34: not valid; 2.7 s; peak memory 117 MiB.
+2026-12-07T08:04:39Z INFO [34/704] d2e9a226-9751-4cc4-9f70-285a8af8d8c6: not valid; 2.7 s; peak memory 117 MiB.
+2026-12-07T08:04:40Z WARNING d3089a50-9a1e-4bc6-8832-029280f0f06a: failed while opening the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-07T08:04:42Z INFO [36/704] d319431b-ca28-447a-add5-291b41bee306: not valid; 2.6 s; peak memory 117 MiB.
+2026-12-07T08:04:45Z INFO [37/704] d32184ef-7e47-4eac-94f6-0a97109d65de: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:04:47Z INFO [38/704] d329410b-f051-4296-a36b-4edb31bcfe00: not valid; 2.6 s; peak memory 117 MiB.
+2026-12-07T08:04:50Z INFO [39/704] d334c605-1a8a-4338-80a8-c31fbaf08c37: not valid; 2.9 s; peak memory 117 MiB.
+2026-12-07T08:04:52Z INFO [40/704] d35572dd-e3ef-474a-8287-5cfae809cbaf: not valid; 2.4 s; peak memory 117 MiB.
+2026-12-07T08:04:55Z INFO [41/704] d3648b42-14dd-4974-b21f-cfd526279f9b: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:04:57Z INFO [42/704] d386dc89-5baf-4841-bcc3-10af3b48c2e4: not valid; 2.4 s; peak memory 117 MiB.
+2026-12-07T08:05:00Z INFO [43/704] d3a058cc-807c-4f33-bb2e-64dc1158e534: not valid; 2.7 s; peak memory 117 MiB.
+2026-12-07T08:05:03Z INFO [44/704] d3b10712-67a1-412f-8f52-8b5d607d4a5d: not valid; 2.7 s; peak memory 117 MiB.
+2026-12-07T08:05:05Z INFO [45/704] d3c27dc8-2bf8-48f6-8205-fa371651f8bb: not valid; 2.8 s; peak memory 117 MiB.
+2026-12-07T08:05:08Z INFO [46/704] d3dba720-a2c7-4f26-bbf9-4dbd87ed1eff: not valid; 2.2 s; peak memory 117 MiB.
+2026-12-07T08:05:10Z INFO [47/704] d4156868-b4fb-4ace-8a78-d816b4b2aac8: not valid; 2.8 s; peak memory 117 MiB.
+2026-12-07T08:05:13Z INFO [48/704] d417d7d5-10e5-4535-951f-32f21937b4d0: not valid; 2.6 s; peak memory 117 MiB.
+2026-12-07T08:05:15Z INFO [49/704] d43aedf3-4418-4369-9ad0-77625cd78947: not valid; 2.2 s; peak memory 117 MiB.
+2026-12-07T08:05:18Z INFO [50/704] d4426d13-70a6-407f-a698-90b7759e6526: not valid; 2.5 s; peak memory 117 MiB.
+2026-12-07T08:05:18Z INFO [50/704] d4426d13-70a6-407f-a698-90b7759e6526: checkpointed 3050 new records.
+2026-12-07T08:05:21Z INFO [51/704] d442da2a-9d5a-4f02-ae92-6197caac5d6a: not valid; 2.6 s; peak memory 170 MiB.
+2026-12-07T08:05:23Z INFO [52/704] d44f9a8e-d8d5-420e-a04a-3a4ff5c16718: not valid; 2.3 s; peak memory 170 MiB.
+2026-12-07T08:05:26Z INFO [53/704] d47200d0-d599-4508-8465-4385fbf42f57: not valid; 2.3 s; peak memory 170 MiB.
+2026-12-07T08:05:28Z INFO [54/704] d47f0e9a-b3d1-4ba8-8ef0-f1fcdfd0e9f3: not valid; 2.3 s; peak memory 170 MiB.
+2026-12-07T08:05:31Z INFO [55/704] d4920ee6-9579-46fe-a0b0-8f6ab07004ba: not valid; 2.6 s; peak memory 170 MiB.
+2026-12-07T08:05:33Z INFO [56/704] d49272bd-81f2-4f10-a23c-f76645cb4de1: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:05:35Z INFO [57/704] d4976e32-81c1-41a0-ae1a-944f77d73fc8: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:05:38Z INFO [58/704] d4a98adc-5070-4cab-ae66-a0396a5bac2f: not valid; 2.3 s; peak memory 170 MiB.
+2026-12-07T08:05:41Z INFO [59/704] d4c69953-d629-4f99-8dd9-6a74a164ccad: not valid; 2.8 s; peak memory 170 MiB.
+2026-12-07T08:05:43Z INFO [60/704] d4d94dd4-7ecb-46c2-984c-b4e54fc7bb4f: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:05:45Z INFO [61/704] d4fdd11f-49d7-4a2a-a80d-106d2601609f: not valid; 2.6 s; peak memory 170 MiB.
+2026-12-07T08:05:48Z INFO [62/704] d51a37bb-5f4d-4950-a076-2711d52d8b94: not valid; 2.5 s; peak memory 170 MiB.
+2026-12-07T08:05:51Z INFO [63/704] d51a6693-07d4-4f30-b636-e3b80b483d1e: not valid; 2.6 s; peak memory 170 MiB.
+2026-12-07T08:05:53Z INFO [64/704] d52b6ecd-90ce-45c9-96c0-0cd599b66f10: not valid; 2.3 s; peak memory 170 MiB.
+2026-12-07T08:05:55Z INFO [65/704] d52c573d-5c15-47f8-bf98-101f45ca804c: not valid; 2.3 s; peak memory 170 MiB.
+2026-12-07T08:05:58Z INFO [66/704] d52cb18a-d11a-4722-ada7-a24def583627: not valid; 2.6 s; peak memory 170 MiB.
+2026-12-07T08:06:00Z INFO [67/704] d537b659-4d6b-4dfd-ae24-166afc0858d3: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:06:01Z INFO [68/704] d5445ada-ba5c-4585-8bef-9c52a8c7e202: valid; 0.7 s; peak memory 170 MiB.
+2026-12-07T08:06:03Z INFO [69/704] d54a43c2-f48f-4cec-8c2e-6e4cc6bd4634: not valid; 2.6 s; peak memory 170 MiB.
+2026-12-07T08:06:04Z INFO [70/704] d54a5224-bc4d-4b0c-b6af-2ef17c05abce: valid; 0.7 s; peak memory 170 MiB.
+2026-12-07T08:06:07Z INFO [71/704] d567dba1-d84a-417a-ba24-f8709fab8ee8: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:06:09Z INFO [72/704] d588d831-ee54-4395-8450-cdbb87ed3f03: not valid; 2.6 s; peak memory 170 MiB.
+2026-12-07T08:06:12Z INFO [73/704] d5a504dd-9b1a-44c9-b536-666c24dd7004: not valid; 2.6 s; peak memory 170 MiB.
+2026-12-07T08:06:14Z INFO [74/704] d5d71975-4e0c-40c5-a91f-c03452a0a8f9: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:06:17Z INFO [75/704] d5e21343-12a3-4a1b-8538-11033868b3dd: not valid; 2.7 s; peak memory 170 MiB.
+2026-12-07T08:06:20Z INFO [76/704] d5f0adf9-0d8d-4d92-950d-04c2619bae02: not valid; 2.5 s; peak memory 170 MiB.
+2026-12-07T08:06:22Z INFO [77/704] d603fe61-8ab4-43a6-9793-807730c19fda: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:06:24Z INFO [78/704] d61157b3-fd7e-4f31-b4e7-0ffbca488146: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:06:27Z INFO [79/704] d6116886-fbaf-4765-b34c-de1502e28f7d: not valid; 2.3 s; peak memory 170 MiB.
+2026-12-07T08:06:29Z INFO [80/704] d642a72e-4dce-4ed2-b105-0250e3b962f4: not valid; 2.5 s; peak memory 170 MiB.
+2026-12-07T08:06:32Z INFO [81/704] d64e2f95-8f36-4c7f-986b-d88e203e66a1: not valid; 2.9 s; peak memory 170 MiB.
+2026-12-07T08:06:35Z INFO [82/704] d670ebb6-f7bf-4942-a666-cc278eb40a23: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:06:35Z INFO [83/704] d686ea8a-e2c2-4b01-9501-bdb697439816: valid; 0.8 s; peak memory 170 MiB.
+2026-12-07T08:06:38Z INFO [84/704] d6aa2d63-3918-4e4b-8bf4-2a5da8f431ad: not valid; 2.7 s; peak memory 170 MiB.
+2026-12-07T08:06:40Z INFO [85/704] d6b9c286-0b9e-480a-8fcc-865f0ee5ee7c: not valid; 2.3 s; peak memory 170 MiB.
+2026-12-07T08:06:43Z INFO [86/704] d6c51ee3-5d01-4efc-864c-f3a66f4ffba7: not valid; 2.9 s; peak memory 170 MiB.
+2026-12-07T08:06:46Z INFO [87/704] d6c75d73-629c-480d-bad6-ccae1fe2dce9: not valid; 2.7 s; peak memory 170 MiB.
+2026-12-07T08:06:48Z INFO [88/704] d6e1aca3-4246-43fb-ab2f-b9ecfc92e402: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:06:51Z INFO [89/704] d71f7877-4a3d-4cf8-a3e5-87d65fc0b23c: not valid; 2.7 s; peak memory 170 MiB.
+2026-12-07T08:06:53Z INFO [90/704] d7266320-a169-407e-8c5d-6dfedc77eee9: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:06:56Z INFO [91/704] d729a14f-6cc4-412b-9cf6-6ce24b22e3af: not valid; 2.7 s; peak memory 170 MiB.
+2026-12-07T08:06:58Z INFO [92/704] d72bba18-b43c-431a-b1c1-3104d57b5bc1: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:07:01Z INFO [93/704] d72caae9-79c2-4640-a067-680eb0106fb9: not valid; 2.4 s; peak memory 170 MiB.
+2026-12-07T08:07:03Z INFO [94/704] d73241cf-da6d-489e-8e61-7d8bd5191472: not valid; 2.6 s; peak memory 170 MiB.
+2026-12-07T08:07:04Z INFO [95/704] d7336346-1080-41c7-b6d6-d2d1cd3569a5: valid; 0.8 s; peak memory 170 MiB.
+2026-12-07T08:07:07Z INFO [96/704] d74aaa28-5b63-4691-a9d9-e92c79a8c2f7: not valid; 2.3 s; peak memory 170 MiB.
+2026-12-07T08:07:09Z INFO [97/704] d7542461-a130-4f0d-ac1a-116fe5ba5087: not valid; 2.8 s; peak memory 170 MiB.
+2026-12-07T08:07:12Z INFO [98/704] d7752fb5-7b9d-4ab3-92a7-895178f40543: not valid; 2.2 s; peak memory 170 MiB.
+2026-12-07T08:07:14Z INFO [99/704] d77df3d6-bb4c-4172-b7d9-c99c1848efc0: not valid; 2.5 s; peak memory 170 MiB.
+2026-12-07T08:07:17Z INFO [100/704] d78fc0c2-332e-47fe-810c-906b5e2c325b: not valid; 2.7 s; peak memory 170 MiB.
+2026-12-07T08:07:17Z INFO [100/704] d78fc0c2-332e-47fe-810c-906b5e2c325b: checkpointed 3100 new records.
+2026-12-07T08:07:20Z INFO [101/704] d7935b02-7367-4112-a8c0-b1e90adf68e9: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:07:22Z INFO [102/704] d7947de4-98e8-46c3-b317-5d31ff49ffb1: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:07:25Z INFO [103/704] d79a1066-1634-4f7d-af0d-31116903b86f: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:07:27Z INFO [104/704] d7a2bd97-b420-41b6-b0bc-fbe4eeb932ca: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:07:30Z INFO [105/704] d7abb0c4-8fc9-47ad-9132-e7eb5fc4f7d8: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:07:32Z INFO [106/704] d7ce968e-d3b9-4903-9762-48200f081705: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:07:34Z INFO [107/704] d7d1cd4f-5da3-40a7-b1d9-ace82eeb91a8: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:07:37Z INFO [108/704] d7df4abb-b5ca-4b5a-b945-4858d9039e91: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:07:40Z INFO [109/704] d7e2bdcf-b482-457c-8781-ef8193d101ff: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:07:42Z INFO [110/704] d800d2c5-fbd6-44c0-ae77-cfac9fe489f7: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:07:45Z INFO [111/704] d802198a-bf7a-42e3-9f94-f88c8c8d185e: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:07:47Z INFO [112/704] d813bd09-4397-4b54-aebb-23435cfd7c36: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:07:49Z INFO [113/704] d8257839-8b7d-4b83-8a88-2a4bc0a92778: not valid; 2.3 s; peak memory 174 MiB.
+2026-12-07T08:07:52Z INFO [114/704] d851f158-a49b-423f-ac5f-de2b824037a8: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:07:55Z INFO [115/704] d890efd6-263c-4617-bd7f-7abc77823e51: not valid; 2.8 s; peak memory 174 MiB.
+2026-12-07T08:07:57Z INFO [116/704] d8988545-3f66-465a-83a0-c4c7eaeaf823: not valid; 2.0 s; peak memory 174 MiB.
+2026-12-07T08:07:59Z INFO [117/704] d89c907e-c9b8-49ce-bac2-0a6703fb691d: not valid; 2.3 s; peak memory 174 MiB.
+2026-12-07T08:08:01Z INFO [118/704] d8aa61ab-b420-42c5-9e8e-50736934f4f9: not valid; 2.1 s; peak memory 174 MiB.
+2026-12-07T08:08:04Z INFO [119/704] d8c0af76-584f-40e9-b0d1-facb6b2d4a3e: not valid; 2.3 s; peak memory 174 MiB.
+2026-12-07T08:08:06Z INFO [120/704] d8c202ef-9532-4d3e-978e-d98f1c4a2979: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:08:09Z INFO [121/704] d8d32845-f9c5-460a-a2a5-b4b7bae9a430: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:08:11Z INFO [122/704] d8eab242-1b35-448e-a006-cfc8e4526ad3: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:08:13Z INFO [123/704] d8f11ba0-a296-44e1-9771-046f1d21585d: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:08:16Z INFO [124/704] d8f19a8e-be5f-45da-9e6a-84596fff5026: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:08:19Z INFO [125/704] d8f3fc8d-50e5-47bd-bb13-95df36ae620f: not valid; 3.0 s; peak memory 174 MiB.
+2026-12-07T08:08:22Z INFO [126/704] d90dcd96-292b-4ce6-a986-6d52e9404aeb: not valid; 2.8 s; peak memory 174 MiB.
+2026-12-07T08:08:23Z INFO [127/704] d91c5df0-3527-43b6-87e3-f97c8d590d19: valid; 0.7 s; peak memory 174 MiB.
+2026-12-07T08:08:25Z INFO [128/704] d92699b5-081b-428d-9dd6-dadb999174d3: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:08:28Z INFO [129/704] d9394928-76d6-41f1-976e-d96548c6f375: not valid; 2.8 s; peak memory 174 MiB.
+2026-12-07T08:08:31Z INFO [130/704] d957a319-2bb7-4863-9d9a-87d6a6127bb3: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:08:33Z INFO [131/704] d95f3b5a-551b-4dd2-89ad-7555a12c98a4: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:08:36Z INFO [132/704] d97385a7-8c4c-45e3-85bd-74d7434e7a6f: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:08:38Z INFO [133/704] d97cf8ad-fef7-4b50-9300-b450f94a8263: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:08:39Z INFO [134/704] d982848b-c001-4b2b-bc01-a60df7a3f358: valid; 0.6 s; peak memory 174 MiB.
+2026-12-07T08:08:42Z INFO [135/704] d9835d39-4764-4879-9015-15d1286e0b5d: not valid; 2.8 s; peak memory 174 MiB.
+2026-12-07T08:08:44Z INFO [136/704] d995592b-b82a-475e-ab29-0bfcf2eb6e22: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:08:47Z INFO [137/704] d9b016f2-452a-4eb0-bfb0-90871aee05ac: not valid; 2.8 s; peak memory 174 MiB.
+2026-12-07T08:08:50Z INFO [138/704] d9c01f0f-9b75-444f-b607-cced1ebb6299: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:08:53Z INFO [139/704] d9c2fbfd-3446-4b99-acd3-ef674f01101e: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:08:53Z INFO [140/704] d9cc6a2b-7438-4dca-aa8b-088a0012719b: valid; 0.6 s; peak memory 174 MiB.
+2026-12-07T08:08:56Z INFO [141/704] d9d1fc8e-4107-47ae-8890-991b1f44d723: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:08:58Z INFO [142/704] d9d5bae1-ef73-4b14-b25f-c9be4d395f07: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:09:01Z INFO [143/704] d9d9b7ef-e225-4f4d-b08c-8591b64c5ba4: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:09:03Z INFO [144/704] d9e1e56d-4eb4-4f7f-aade-33a57f4b4194: not valid; 2.3 s; peak memory 174 MiB.
+2026-12-07T08:09:06Z INFO [145/704] d9e3239c-e894-4be6-a9a2-df9e3d2ca3b1: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:09:08Z INFO [146/704] d9e97643-11ef-4be4-8800-d55155d770a8: not valid; 2.2 s; peak memory 174 MiB.
+2026-12-07T08:09:11Z INFO [147/704] d9f141e1-f287-435f-ad38-73b2e464056b: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:09:13Z INFO [148/704] d9f4da7f-72f9-4732-8e42-38c678090d32: not valid; 2.1 s; peak memory 174 MiB.
+2026-12-07T08:09:15Z INFO [149/704] d9fad6ce-5175-4b46-89b4-3719a5691d48: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:09:18Z INFO [150/704] da09c2b6-d42c-42e3-ba34-c0fe192d5359: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:09:18Z INFO [150/704] da09c2b6-d42c-42e3-ba34-c0fe192d5359: checkpointed 3150 new records.
+2026-12-07T08:09:21Z INFO [151/704] da0cedc3-00ff-4ee5-9b15-920d6734e969: not valid; 2.8 s; peak memory 174 MiB.
+2026-12-07T08:09:24Z INFO [152/704] da23ff7d-ec65-4f64-aa03-2b3e2277fb0d: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:09:26Z INFO [153/704] da2bc12e-6d5d-4291-bc0f-f3bca59c2343: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:09:29Z INFO [154/704] da3a0aae-bfae-49b1-95eb-7b50933fc753: not valid; 2.9 s; peak memory 174 MiB.
+2026-12-07T08:09:32Z INFO [155/704] da6a6318-183a-4e0e-b342-3f58a9996335: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:09:32Z INFO [156/704] da726b0f-8e4d-443b-a39c-d83d17ceeade: valid; 0.6 s; peak memory 174 MiB.
+2026-12-07T08:09:35Z INFO [157/704] da80a929-59e0-4ca6-9f96-7c0db45dbee0: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:09:37Z INFO [158/704] da91ad19-7a7b-4094-8149-55f6a6e8424a: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:09:40Z INFO [159/704] da94d2db-034a-46bd-921b-2e0579a142f5: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:09:42Z INFO [160/704] db24e854-0645-4580-b75d-fcec273c6efa: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:09:45Z INFO [161/704] db339307-1dd3-4974-822c-575fcc11fc21: not valid; 2.3 s; peak memory 174 MiB.
+2026-12-07T08:09:47Z INFO [162/704] db392b65-7179-48c0-af6e-b63eb7266d6d: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:09:50Z INFO [163/704] db692292-5ffe-4c80-aa1d-3fd5c2346f0b: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:09:52Z INFO [164/704] db827f47-5500-4d3a-9dc5-40b1a33e38ca: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:09:55Z INFO [165/704] db92d20c-66d1-46f8-9bb3-9a937de03533: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:09:57Z INFO [166/704] dbaed46e-1a20-40dd-a5d1-8fd0301e1230: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:09:59Z INFO [167/704] dbc10c88-7385-486c-b7ca-58c3a2b056a4: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:10:02Z INFO [168/704] dbc35d3e-c243-44ca-9c7c-aa0165418661: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:10:04Z INFO [169/704] dbe74316-2d6f-45ef-9c3c-6ea3576b4dfc: not valid; 2.2 s; peak memory 174 MiB.
+2026-12-07T08:10:07Z INFO [170/704] dbec6a45-b266-4be9-bd56-929481bb22da: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:10:07Z INFO [171/704] dbfca27d-99fb-4eba-b8fa-eb4d4ff8e947: not valid; 0.6 s; peak memory 174 MiB.
+2026-12-07T08:10:10Z INFO [172/704] dc3a2615-14f7-41c3-be07-4388bc761d1e: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:10:13Z INFO [173/704] dc40ff14-5f36-428f-ac29-b190267dca3c: not valid; 2.8 s; peak memory 174 MiB.
+2026-12-07T08:10:13Z INFO [174/704] dc57ee43-e63f-40f6-a9d9-4dcf4c76be36: valid; 0.5 s; peak memory 174 MiB.
+2026-12-07T08:10:16Z INFO [175/704] dc6234ac-d24a-4106-ae98-2a8210118559: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:10:18Z INFO [176/704] dc73bb57-287a-45a7-ac30-2097fac1b01b: not valid; 2.3 s; peak memory 174 MiB.
+2026-12-07T08:10:21Z INFO [177/704] dc7552ef-3ce8-439e-97b6-e65a5c0257e1: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:10:22Z INFO [178/704] dcac89e9-3bd8-4e00-aad8-419734729bcf: valid; 0.7 s; peak memory 174 MiB.
+2026-12-07T08:10:24Z INFO [179/704] dcba58d9-10ce-4531-8329-c2568f570448: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:10:26Z INFO [180/704] dccf24e0-38d1-4f84-996f-cc74e9871b8e: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:10:29Z INFO [181/704] dcd5e92d-9cb1-4c36-a031-aa0d8a5c91b6: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:10:31Z INFO [182/704] dcd88c92-5405-4823-b4d0-b545e0fb1957: not valid; 2.3 s; peak memory 174 MiB.
+2026-12-07T08:10:34Z INFO [183/704] dcdf9b4d-d2cf-4ba2-8037-2b73280eb1f8: not valid; 2.7 s; peak memory 174 MiB.
+2026-12-07T08:10:37Z INFO [184/704] dcec0d86-9ceb-4708-9219-69a196e34028: not valid; 3.0 s; peak memory 174 MiB.
+2026-12-07T08:10:39Z INFO [185/704] dcfd7900-6996-4d0d-a8b4-df7696efeac5: not valid; 2.3 s; peak memory 174 MiB.
+2026-12-07T08:10:42Z INFO [186/704] dd1621fc-738a-42de-bde4-883ac6f52886: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:10:42Z INFO [187/704] dd1c22ab-71f9-4d63-b139-db205ca35dbb: valid; 0.8 s; peak memory 174 MiB.
+2026-12-07T08:10:45Z INFO [188/704] dd2849f9-d564-445b-8545-d99b83c8df08: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:10:47Z INFO [189/704] dd470022-2c8b-4cff-b39d-00875ee1100b: not valid; 1.8 s; peak memory 174 MiB.
+2026-12-07T08:10:48Z INFO [190/704] dd5e677d-43b4-45b9-ad88-949e21036a15: valid; 0.8 s; peak memory 174 MiB.
+2026-12-07T08:10:50Z INFO [191/704] dd6af85a-39ad-4786-a909-c4979e2426ca: not valid; 2.6 s; peak memory 174 MiB.
+2026-12-07T08:10:52Z INFO [192/704] dd7867bd-6b6f-40b1-8fe4-d99326073466: not valid; 2.1 s; peak memory 174 MiB.
+2026-12-07T08:10:53Z INFO [193/704] dd821c44-1410-4c40-9c2b-b0472ea92b84: valid; 1.1 s; peak memory 174 MiB.
+2026-12-07T08:10:56Z INFO [194/704] dd98466d-c26c-4ae7-86da-e9121cf44daa: not valid; 2.9 s; peak memory 174 MiB.
+2026-12-07T08:10:59Z INFO [195/704] dd9ec29f-df30-45ec-b523-c74fd48126f2: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:10:59Z INFO [196/704] ddcb56dd-b080-4287-836d-f5ea150b394b: valid; 0.8 s; peak memory 174 MiB.
+2026-12-07T08:11:02Z INFO [197/704] ddcf71d1-eabd-4b41-93f2-97fb8592fb54: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:11:04Z INFO [198/704] dde622fe-380e-403a-b17e-ee0a78e3b0f6: not valid; 2.4 s; peak memory 174 MiB.
+2026-12-07T08:11:07Z INFO [199/704] ddf3717f-1acb-4740-8fd2-de63a521e7d4: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:11:09Z INFO [200/704] ddf7dd80-376b-4bb7-b271-83ac7e3b741c: not valid; 2.5 s; peak memory 174 MiB.
+2026-12-07T08:11:10Z INFO [200/704] ddf7dd80-376b-4bb7-b271-83ac7e3b741c: checkpointed 3200 new records.
+2026-12-07T08:11:11Z INFO [201/704] de375a2e-4998-4886-89a5-95b52b4635a3: valid; 0.9 s; peak memory 177 MiB.
+2026-12-07T08:11:13Z INFO [202/704] de3a0395-7b5e-48d3-824a-6ef4b3c87dab: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:11:16Z INFO [203/704] de583ecb-c7d4-4191-8145-b97f9987d657: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:11:19Z INFO [204/704] de599009-4ad9-457c-b6e0-7d4f5fb4c8dc: not valid; 3.0 s; peak memory 177 MiB.
+2026-12-07T08:11:22Z INFO [205/704] de6233c9-6f79-4600-b861-32a8443e106d: not valid; 2.8 s; peak memory 177 MiB.
+2026-12-07T08:11:24Z INFO [206/704] de9677e0-9f40-46b9-b080-fbaacdb655b3: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:11:27Z INFO [207/704] dec3cd63-1868-4507-8ddb-b91cb6849339: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:11:29Z INFO [208/704] ded9c407-a241-492b-bf18-29cea3b54733: not valid; 2.1 s; peak memory 177 MiB.
+2026-12-07T08:11:31Z INFO [209/704] def4d428-bf3c-429a-b915-65f75efdc930: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:11:34Z INFO [210/704] df1d8812-c2b7-4e50-bf14-48907e008ff7: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:11:35Z INFO [211/704] df1fb22a-efce-4836-bdbe-d39d3f209ac1: valid; 0.7 s; peak memory 177 MiB.
+2026-12-07T08:11:35Z INFO [212/704] df332dce-f677-44b8-96bd-3787450d7e08: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:11:38Z INFO [213/704] df3a7495-2c44-4c7d-aa58-8bd658c51c4d: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:11:39Z INFO [214/704] df512667-fe77-46f2-8108-3ad0b03de9af: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:11:41Z INFO [215/704] df5a42a2-a7b0-498c-89d3-2b98444fd3b3: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:11:44Z INFO [216/704] df5ffd00-0c4a-4adc-815c-5ee22ccd7a56: not valid; 3.0 s; peak memory 177 MiB.
+2026-12-07T08:11:47Z INFO [217/704] df6947db-bac9-447e-beb6-0e6e45024687: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:11:49Z INFO [218/704] df758d26-237a-4cb9-a0dc-df558137a6fe: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:11:50Z INFO [219/704] df76890f-97a9-4179-ae0f-ebff62a6dbda: valid; 0.9 s; peak memory 177 MiB.
+2026-12-07T08:11:53Z INFO [220/704] df7d2b2e-b927-490a-8276-ace915d59978: not valid; 2.9 s; peak memory 177 MiB.
+2026-12-07T08:11:56Z INFO [221/704] df9fb8dc-ff69-472d-9c9e-843454074101: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:11:59Z INFO [222/704] dfa1433b-2221-42e0-845e-447962d80545: not valid; 3.0 s; peak memory 177 MiB.
+2026-12-07T08:12:01Z INFO [223/704] dfad6631-410a-4ac8-91ca-7ee1155d3c9c: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:12:04Z INFO [224/704] dfccc43d-c6c0-4cbe-82ec-9b893f074a4c: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:12:05Z INFO [225/704] dfd10b4b-b4e4-46ba-99f4-1613310b828e: valid; 0.7 s; peak memory 177 MiB.
+2026-12-07T08:12:06Z INFO [226/704] dfd7fb55-fdf9-4a3b-b792-74ce7ca73ac0: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:12:08Z INFO [227/704] dfdfd6d3-259b-4cc1-914b-a13eb1a38313: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:12:09Z INFO [228/704] dff5a80f-fd95-4162-9525-a5de1875168d: valid; 0.7 s; peak memory 177 MiB.
+2026-12-07T08:12:11Z INFO [229/704] e001ebf8-0085-4738-a29d-8b58c9f70a29: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:12:14Z INFO [230/704] e00a141c-083a-46c2-9836-643d7116ef6f: not valid; 2.8 s; peak memory 177 MiB.
+2026-12-07T08:12:17Z INFO [231/704] e02ca2bc-c956-4068-8616-cf7dcb759cfe: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:12:17Z INFO [232/704] e038b107-ff5d-4e7b-805a-4f0da019f60f: valid; 0.7 s; peak memory 177 MiB.
+2026-12-07T08:12:18Z INFO [233/704] e03944b5-b2d9-413c-b135-d3ca714bd6cd: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:12:20Z INFO [234/704] e03acb97-cfca-4443-8c30-e58efb7032da: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:12:23Z INFO [235/704] e04eacd5-8b66-43a6-bf2e-064441c86aef: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:12:25Z INFO [236/704] e0557493-43ad-4b71-a4d4-ea5182176b30: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:12:28Z INFO [237/704] e062f445-8039-47ff-927c-ce150ef5374d: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:12:31Z INFO [238/704] e06fd047-e461-41fd-a5a4-49007ffcfcfb: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:12:33Z INFO [239/704] e072d59e-c123-45e7-b056-019fbedebf72: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:12:35Z INFO [240/704] e07bc05d-70bb-46d6-ba5f-eb9c28191676: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:12:36Z INFO [241/704] e07c651f-6cd2-469a-994a-be1e25ec52bb: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:12:39Z INFO [242/704] e081e97d-945a-40d9-bba3-ec4e7f89a9d3: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:12:41Z INFO [243/704] e08372a8-4091-4c7c-bd3a-086c6da15464: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:12:44Z INFO [244/704] e08cbea7-ab12-41f5-bb42-2ec7753ddea4: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:12:46Z INFO [245/704] e0a6a4d7-e025-41cb-9e0e-5d4ef7eb1ee0: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:12:48Z INFO [246/704] e0a753ab-04dc-48e9-bb82-ec15891abd52: not valid; 2.2 s; peak memory 177 MiB.
+2026-12-07T08:12:51Z INFO [247/704] e0c4c80a-3bde-4418-91ea-f29b00ffb4eb: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:12:54Z INFO [248/704] e0de519d-5e6b-4325-b2af-287687323ffe: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:12:56Z INFO [249/704] e0ea5d4f-8bdc-4a24-ad74-7bf518e99e44: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:12:59Z INFO [250/704] e0eaafd8-6696-49a1-8a29-960ba5ebe677: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:12:59Z INFO [250/704] e0eaafd8-6696-49a1-8a29-960ba5ebe677: checkpointed 3250 new records.
+2026-12-07T08:13:00Z INFO [251/704] e10b9c62-418e-4730-a458-1bf06ea2771c: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:13:03Z INFO [252/704] e1110d72-4c1a-439f-a065-5b2aa9069eaf: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:13:05Z INFO [253/704] e116ddab-8a42-4c19-9d6b-a984c0ed7f6a: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:13:06Z INFO [254/704] e1229d66-fde9-451b-ac0d-7b1cde0b5cd8: valid; 0.9 s; peak memory 177 MiB.
+2026-12-07T08:13:08Z INFO [255/704] e1295a4f-7d60-491e-919b-2b45e5a6060a: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:13:11Z INFO [256/704] e157789f-1a92-4ff0-87e4-ead473251368: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:13:13Z INFO [257/704] e1699fd6-63c0-4a65-802c-2af0475c8eb6: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:13:16Z INFO [258/704] e1757070-2538-4092-a80f-54f5d827c975: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:13:18Z INFO [259/704] e17d79de-573d-4694-8b4c-3a53f3fe81b6: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:13:21Z INFO [260/704] e1891bed-a5e6-40c5-af5a-d663d3a478cb: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:13:23Z INFO [261/704] e18d9a5d-888f-42bd-b843-808a03184888: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:13:26Z INFO [262/704] e19a53ae-699f-47fb-810e-3d3fe62277ed: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:13:29Z INFO [263/704] e1a1db9f-b8dd-403c-a758-e0d6d50ebf80: not valid; 2.8 s; peak memory 177 MiB.
+2026-12-07T08:13:32Z INFO [264/704] e1a27fb3-9e8a-408a-bcf8-9b8f72eca21f: not valid; 3.3 s; peak memory 177 MiB.
+2026-12-07T08:13:35Z INFO [265/704] e1b26853-1a6d-4180-b0cc-0fee38fd6f8a: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:13:37Z INFO [266/704] e20b23fe-1ffa-40b1-bb1d-434c9f7e9c08: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:13:40Z INFO [267/704] e22bdbe4-8296-45fe-a636-bf7ac1471daa: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:13:42Z INFO [268/704] e22d5db5-1565-4adc-8d36-fac4b76064aa: not valid; 2.2 s; peak memory 177 MiB.
+2026-12-07T08:13:45Z INFO [269/704] e2595902-5aa7-44de-9a72-ab314a86a2ed: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:13:47Z INFO [270/704] e277261e-251d-4c62-8ce1-1e63aa07ed36: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:13:50Z INFO [271/704] e2a31b2d-a57d-4ab2-afc1-a4c1ebccb3d7: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:13:52Z INFO [272/704] e2a7ce1a-0319-473e-ba69-6eb4e9956372: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:13:55Z INFO [273/704] e2b30c20-f941-41eb-bd64-61ed0d2317db: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:13:57Z INFO [274/704] e2cfc3dc-2d24-42d7-9f35-8a217a697e35: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:14:00Z INFO [275/704] e2efce07-009e-4edb-8dbe-4b6c1c32b5e0: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:14:02Z INFO [276/704] e2f9cd5c-ab90-4fa6-9750-d9fd1482b2d4: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:14:05Z INFO [277/704] e317dbf4-7fc4-4b6c-8490-db7debdb0ab6: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:14:07Z INFO [278/704] e3200e41-73be-4bfa-bbde-c7b59153d119: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:14:10Z INFO [279/704] e3299b5a-9330-4a4b-b9bb-8384bed8c858: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:14:11Z INFO [280/704] e3364532-f935-4af3-9668-26900998cd63: valid; 0.9 s; peak memory 177 MiB.
+2026-12-07T08:14:13Z INFO [281/704] e34054ef-4929-408c-b721-c46b93c80139: not valid; 1.9 s; peak memory 177 MiB.
+2026-12-07T08:14:15Z INFO [282/704] e343fd15-b1cd-4378-a410-e6be0dfecd93: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:14:16Z INFO [283/704] e348cf25-9a3c-4677-bd8d-251e76c658d5: valid; 0.7 s; peak memory 177 MiB.
+2026-12-07T08:14:19Z INFO [284/704] e35105a3-9cb5-462a-9537-748ff8327b9d: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:14:21Z INFO [285/704] e38ba89b-7d4f-4469-94d6-5f9f37be292a: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:14:24Z INFO [286/704] e3909732-e7f3-4151-beab-9836d25942cc: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:14:27Z INFO [287/704] e390ff3f-f8ff-441f-a85d-64edd79653ae: not valid; 2.8 s; peak memory 177 MiB.
+2026-12-07T08:14:29Z INFO [288/704] e391fa0c-b37b-40db-8254-aed7aaf04ecc: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:14:32Z INFO [289/704] e3a48551-49fd-4ac4-8ec3-d53cbced1ee2: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:14:35Z INFO [290/704] e3a73f3e-9d58-463e-a5e9-5bed93e26a7d: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:14:37Z INFO [291/704] e3b30da6-88c6-4c3b-b97c-8c9cd4fd3859: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:14:39Z INFO [292/704] e3fa91b8-be41-4e12-818c-e3b5708c7775: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:14:40Z INFO [293/704] e402db15-76f3-44dd-8983-24ac9980fbf4: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:14:43Z INFO [294/704] e40daed2-b208-4eaf-a033-ca38b66959ff: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:14:45Z INFO [295/704] e40e109e-9f0c-4f15-99d1-96891c9bdc52: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:14:48Z INFO [296/704] e4287a57-e4bf-42b6-87f4-9a6cdaf44f07: not valid; 2.8 s; peak memory 177 MiB.
+2026-12-07T08:14:51Z INFO [297/704] e4508957-7dc4-4bae-aaf2-fae7ab85fc13: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:14:53Z INFO [298/704] e47006f6-25f3-451b-90ba-f18c29cea4a0: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:14:54Z INFO [299/704] e471f873-7c74-4f71-b3b9-2054898693c0: valid; 0.7 s; peak memory 177 MiB.
+2026-12-07T08:14:55Z INFO [300/704] e47d4b64-6603-4f88-b3d0-cad74aca64ad: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:14:55Z INFO [300/704] e47d4b64-6603-4f88-b3d0-cad74aca64ad: checkpointed 3300 new records.
+2026-12-07T08:14:58Z INFO [301/704] e485985a-abbd-4493-b623-4b76d05fda7a: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:15:00Z INFO [302/704] e498ede6-dc71-4c99-86ac-c483a3985247: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:15:03Z INFO [303/704] e499e545-7fc5-47ec-b2b7-a01810199312: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:15:05Z INFO [304/704] e49dd0c2-6c14-4c65-9cf1-c71cf288b3a0: not valid; 2.2 s; peak memory 177 MiB.
+2026-12-07T08:15:06Z INFO [305/704] e4b31b4f-8e56-4239-aee9-d4d3d0ccec0d: valid; 0.7 s; peak memory 177 MiB.
+2026-12-07T08:15:08Z INFO [306/704] e4c03adf-9b8d-4575-86fc-f54b3be1e4cc: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:15:11Z INFO [307/704] e4c3e9b1-32f6-4867-a93d-6c7afdc101f8: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:15:13Z INFO [308/704] e4ddc7bb-7d84-4aa3-a771-cac0ccf35909: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:15:16Z INFO [309/704] e4f1afa3-1c81-4a75-9290-15c704f47f91: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:15:18Z INFO [310/704] e4f98bde-10d7-42e9-9c3d-334d96061ff5: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:15:21Z INFO [311/704] e503442d-0ef3-4092-809d-0a44c34ec66f: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:15:23Z INFO [312/704] e5168f3f-20e3-4c8f-97a4-5cb6f6d4eccf: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:15:26Z INFO [313/704] e517d26a-cf5c-4404-8ebd-d47012682fd4: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:15:26Z INFO [314/704] e53e2971-8d1b-4e80-88d9-dc706ffdbf24: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:15:29Z INFO [315/704] e56ccfc9-bfcf-4777-bc7c-e153d11127c2: not valid; 2.8 s; peak memory 177 MiB.
+2026-12-07T08:15:32Z INFO [316/704] e5727940-3939-44f4-8acc-41c4f13192c1: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:15:34Z INFO [317/704] e58e1df0-e3fc-4739-b8cc-414602298071: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:15:37Z INFO [318/704] e594dfd8-230b-4ce0-84e9-c3091d3bc3ae: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:15:39Z INFO [319/704] e5ad880d-ecd7-45ed-8f8b-02aaa17a50c1: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:15:42Z INFO [320/704] e5d3fb1d-99cb-4885-ab2e-ed5e167150df: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:15:43Z INFO [321/704] e60d00a7-1db2-443c-984a-b06ba818923f: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:15:45Z INFO [322/704] e61ebea3-e3b0-4e20-aa5a-34bee7786ddc: not valid; 2.2 s; peak memory 177 MiB.
+2026-12-07T08:15:48Z INFO [323/704] e62d3f6c-d154-40b8-915b-606d43cb4091: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:15:50Z INFO [324/704] e64a5daa-9b3a-4855-a1b2-902faef049b9: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:15:53Z INFO [325/704] e657f42b-464b-4f04-bc74-86ebfec4dafe: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:15:55Z INFO [326/704] e66e4079-7e43-4aea-9f27-2b172effed5f: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:15:58Z INFO [327/704] e67e5388-e0f5-4e71-bac2-8f8396314c74: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:16:00Z INFO [328/704] e68b11b5-9b5b-4bf8-94aa-0bc88529ccdb: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:16:03Z INFO [329/704] e6a1fa6c-2e3b-48ea-91ad-a34f282cb11e: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:16:05Z INFO [330/704] e6b6ea79-b9fc-4d10-9785-8b3e1a556fce: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:16:08Z INFO [331/704] e6bd2c4e-623f-4c13-b3c9-b375437b4a56: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:16:10Z INFO [332/704] e6c764d7-396a-49ef-8bb9-4153c105eb03: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:16:13Z INFO [333/704] e6e64309-daaf-4026-b463-8cd496e2e30a: not valid; 3.0 s; peak memory 177 MiB.
+2026-12-07T08:16:16Z INFO [334/704] e7014ff3-6a12-4803-89e8-8cd61e4d91d0: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:16:18Z INFO [335/704] e709257c-16fd-4619-9819-727eba7e7752: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:16:21Z INFO [336/704] e729f6e6-71c3-4d69-b528-262f7ba572be: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:16:23Z INFO [337/704] e7423afd-cf0b-4316-910a-6723eafad58d: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:16:26Z INFO [338/704] e7458eea-e239-4d44-ad63-4f1756544138: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:16:29Z INFO [339/704] e75404c8-fa76-4128-83e6-59371168607f: not valid; 3.0 s; peak memory 177 MiB.
+2026-12-07T08:16:32Z INFO [340/704] e75ce3a6-a2ea-4faa-91fb-3a33309463eb: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:16:34Z INFO [341/704] e76afdb1-a2f0-46f4-b168-22110a53c0f5: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:16:35Z INFO [342/704] e77bd6f9-ab4f-4ae2-ae0a-d0b8156e3c83: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:16:36Z INFO [343/704] e785f9c5-ed25-409c-b6b9-e1b1afa1beb1: valid; 0.9 s; peak memory 177 MiB.
+2026-12-07T08:16:38Z INFO [344/704] e7947153-42d4-41c1-9062-cabe9e53e9f0: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:16:41Z INFO [345/704] e7a4e87c-f2b1-415c-af11-5f0a46ece9b6: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:16:43Z INFO [346/704] e7ad1073-0a58-4022-8216-4dd54b45a29c: not valid; 2.8 s; peak memory 177 MiB.
+2026-12-07T08:16:46Z INFO [347/704] e7ad8cd5-a15b-4145-bb38-86bc0c5c14ce: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:16:49Z INFO [348/704] e7c62910-b242-4121-98c5-60a26dc3fff2: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:16:51Z INFO [349/704] e7e05855-4313-4322-955e-565c72915393: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:16:54Z INFO [350/704] e7e420fb-18fb-4126-b6ed-401c41dbbcd8: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:16:54Z INFO [350/704] e7e420fb-18fb-4126-b6ed-401c41dbbcd8: checkpointed 3350 new records.
+2026-12-07T08:16:55Z INFO [351/704] e7ef7d87-6ab3-42ae-8d5a-e86515231cee: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:16:57Z INFO [352/704] e819066d-dda1-4212-9b4a-49959d6151eb: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:17:00Z INFO [353/704] e81a11c3-d8bc-4a1a-8413-8e4a65ee898c: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:17:02Z INFO [354/704] e8677b03-3eb0-4f03-b04c-0c33d6592d37: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:17:03Z INFO [355/704] e874b0b1-f6d3-4770-aeba-c6e22d91144b: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:17:05Z INFO [356/704] e8752ed4-eea1-40a1-974f-0a299a04dd7c: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:17:08Z INFO [357/704] e876e000-90fc-4205-bbb4-fd6fd2c73d17: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:17:10Z INFO [358/704] e899189b-ad5a-4bfc-9598-d0c4b2cddf12: not valid; 2.1 s; peak memory 177 MiB.
+2026-12-07T08:17:13Z INFO [359/704] e8bca003-97ab-4e2f-847f-38cc657f37d2: not valid; 2.9 s; peak memory 177 MiB.
+2026-12-07T08:17:16Z INFO [360/704] e8bfeaa2-a5c7-4f90-96b1-94bbcc5faaa6: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:17:18Z INFO [361/704] e8dc93e4-8024-4e55-ad8f-28e80755760d: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:17:21Z INFO [362/704] e8e6989d-1963-46ff-80eb-a657afaed123: not valid; 2.9 s; peak memory 177 MiB.
+2026-12-07T08:17:24Z INFO [363/704] e8f298b3-e8e5-42b6-8a93-0589ac95fc79: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:17:26Z INFO [364/704] e91b61f0-5754-4b9e-a460-b4af30cbbe25: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:17:29Z INFO [365/704] e91f1933-4994-4bdb-8412-ab7123d81463: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:17:31Z INFO [366/704] e92f8f2a-a286-446e-a85f-b756b1d4dcc5: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:17:34Z INFO [367/704] e950dcb4-f055-47b4-886a-6a93033a7efb: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:17:35Z INFO [368/704] e95e6259-5bee-4bb5-b6a8-b3b5a985ad64: valid; 0.9 s; peak memory 177 MiB.
+2026-12-07T08:17:37Z INFO [369/704] e9614fa7-6fe6-443b-8cce-3729bec90527: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:17:38Z INFO [370/704] e9637dbe-09b7-4754-b8b0-4c7b224753e1: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:17:39Z INFO [371/704] e964fe7c-3b0b-4b27-979b-30304f5216fb: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:17:42Z INFO [372/704] e969b5ed-cacb-4ef0-bc4c-b2f8220354d0: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:17:44Z INFO [373/704] e96f03dc-5515-4e4e-9cac-4b14fb04b6cc: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:17:46Z INFO [374/704] e977b418-6875-4675-8e77-7c28c5c2d77d: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:17:49Z INFO [375/704] e97985f8-1d4d-4df3-8e8c-a1e151243657: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:17:52Z INFO [376/704] e981eb3a-4c92-40b8-9c36-1da777f3c5b9: not valid; 2.8 s; peak memory 177 MiB.
+2026-12-07T08:17:54Z INFO [377/704] e9833e1a-8bd6-4a20-95fc-a17e9ffbc0d0: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:17:57Z INFO [378/704] e995189b-fbc4-4d94-bf16-1bad78796e67: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:17:59Z INFO [379/704] e9969be0-fa70-47cb-90f5-310ad84ec891: not valid; 2.3 s; peak memory 177 MiB.
+2026-12-07T08:18:00Z INFO [380/704] e9aa1aed-107c-46e1-b14d-933af43f82d0: valid; 0.8 s; peak memory 177 MiB.
+2026-12-07T08:18:01Z INFO [381/704] e9be1c58-6198-4f06-a65f-f37853fb2e14: valid; 0.9 s; peak memory 177 MiB.
+2026-12-07T08:18:03Z INFO [382/704] e9c586b0-84da-429a-9675-ab10e626ac72: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:18:06Z INFO [383/704] ea0e2e1c-de6d-454c-ad52-8a396aecbf17: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:18:08Z INFO [384/704] ea11b7d3-6f4d-412c-9c7c-35bc3f2dee3d: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:18:11Z INFO [385/704] ea337dee-85d5-4b2c-862a-bffe233c8746: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:18:13Z INFO [386/704] ea554a3f-1357-4735-90b0-4552c4c35333: not valid; 1.8 s; peak memory 177 MiB.
+2026-12-07T08:18:14Z INFO [387/704] ea84a62d-e97b-48df-a8ab-5a334eff16ec: valid; 0.9 s; peak memory 177 MiB.
+2026-12-07T08:18:14Z INFO [388/704] ea857b41-31a2-4646-ab7c-3aa9bcd2379a: valid; 0.7 s; peak memory 177 MiB.
+2026-12-07T08:18:17Z INFO [389/704] eaa137c1-a3b0-459b-a595-96e1121fc11a: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:18:20Z INFO [390/704] eaa2537c-735e-41b0-87b5-ee0d6f58f285: not valid; 3.2 s; peak memory 177 MiB.
+2026-12-07T08:18:23Z INFO [391/704] eab3316b-b84b-43cb-bb79-8e134bfc6122: not valid; 2.5 s; peak memory 177 MiB.
+2026-12-07T08:18:25Z INFO [392/704] eab88162-3756-41dd-840e-c48eb8693818: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:18:28Z INFO [393/704] ead13730-7087-4d43-bbe7-c7c532ed03cc: not valid; 2.4 s; peak memory 177 MiB.
+2026-12-07T08:18:30Z INFO [394/704] eadc841a-e585-456b-a806-213d5f6d1603: not valid; 2.1 s; peak memory 177 MiB.
+2026-12-07T08:18:33Z INFO [395/704] eb02a1a0-79a0-4868-bef4-35a062cb97e3: not valid; 2.7 s; peak memory 177 MiB.
+2026-12-07T08:18:35Z INFO [396/704] eb04371d-fa21-4efc-b088-c3bf97a9c73f: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:18:38Z INFO [397/704] eb0d0b50-893c-4985-a4c3-42dd02be0f0d: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:18:41Z INFO [398/704] eb2de4c4-1a80-42f9-bbf8-7ae1ab5dfdd5: not valid; 2.9 s; peak memory 177 MiB.
+2026-12-07T08:18:43Z INFO [399/704] eb31d6fe-8eeb-43a2-bad8-d6d3f0b96bac: not valid; 2.9 s; peak memory 177 MiB.
+2026-12-07T08:18:46Z INFO [400/704] eb4a0b0c-0113-46e4-b03f-68976fff45d5: not valid; 2.6 s; peak memory 177 MiB.
+2026-12-07T08:18:46Z INFO [400/704] eb4a0b0c-0113-46e4-b03f-68976fff45d5: checkpointed 3400 new records.
+2026-12-07T08:18:49Z INFO [401/704] eb57f58e-92e2-4e18-9997-224910175862: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:18:52Z INFO [402/704] eb7505a8-f019-4924-9bea-c1ac398cb508: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:18:54Z INFO [403/704] eb7f07b5-48ae-4736-92f4-0b6420e1b33d: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:18:57Z INFO [404/704] eb895972-d2ea-43e9-b676-012e4cce0e07: not valid; 3.0 s; peak memory 178 MiB.
+2026-12-07T08:19:00Z INFO [405/704] eb8c13d3-291b-4d49-a6a3-b7cdd781af6d: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:19:02Z INFO [406/704] eb97dbe7-9ffd-40a5-840d-df2af7b142ce: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:19:05Z INFO [407/704] ebd79087-2b07-4250-b860-470b476a7626: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:19:07Z INFO [408/704] ebdc5420-c1b1-4579-8b06-717608a2c476: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:19:09Z INFO [409/704] ebe8e5ab-c3bd-4f36-9842-4d33230dd79b: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:19:12Z INFO [410/704] ebf36ee1-c319-4afc-9e49-d8336c4c90ff: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:19:14Z INFO [411/704] ebffbed9-4c03-43e9-ae7c-d66cc8ba8554: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:19:17Z INFO [412/704] ec149167-4a7b-4fd5-95db-240fd8d7886a: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:19:19Z INFO [413/704] ec1c3629-1be6-468b-bfc2-f67e554c364c: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:19:22Z INFO [414/704] ec2c326d-e41d-45ab-9b86-7bbf1b0dc4e8: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:19:24Z INFO [415/704] ec2d8eb2-84b1-46ff-b093-5e5497c527dd: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:19:27Z INFO [416/704] ec36af44-70e3-412b-b915-dde240edd93e: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:19:29Z INFO [417/704] ec432c2c-cd18-48d2-9847-df5bc25fb56a: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:19:32Z INFO [418/704] ec5149a3-bd2f-4199-b892-e9222d6773dc: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:19:34Z INFO [419/704] ec5f5838-3ce0-4d08-bb2f-c97cb98c6506: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:19:37Z INFO [420/704] ec60b9bd-e1d9-4526-a51c-ad1ddb548a30: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:19:39Z INFO [421/704] ec666c11-60aa-4188-956d-e71a97302f61: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:19:42Z INFO [422/704] ec797318-353b-4150-8d41-9473623b3c71: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:19:44Z INFO [423/704] ec88b21d-131a-43e8-93e6-3d0cb5d8a126: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:19:47Z INFO [424/704] ec987043-b0ae-4def-b090-c5704e2aa14b: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:19:49Z INFO [425/704] ecac297c-6481-4047-977f-5ca5ec1f29d0: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:19:52Z INFO [426/704] ecb38383-a38a-4bb6-bbe0-c188ca26181f: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:19:55Z INFO [427/704] eccb5a3c-c5a1-496b-a96a-abeca1dd79a4: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:19:57Z INFO [428/704] eccbbb1d-d1e2-40d1-a480-9a4365d9cb71: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:20:00Z INFO [429/704] eccf7e79-3ffb-4afc-bd1b-41fcf45fe2c0: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:20:03Z INFO [430/704] ecf588ea-7dae-41ad-a7e1-cb5ee0da38b9: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:20:05Z INFO [431/704] ecfce703-e47b-4fa8-8066-60cdefce0926: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:20:08Z INFO [432/704] ed178450-f607-4c99-91d1-f912893716da: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:20:11Z INFO [433/704] ed19711c-d32a-4535-8ce5-8ed72fd7b0c3: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:20:13Z INFO [434/704] ed6180c9-87e7-47c0-afe4-d17477c29e70: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:20:16Z INFO [435/704] ed885c59-6381-498e-8156-9bec71b3cbf5: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:20:18Z INFO [436/704] ed88a6f9-ef67-4fc5-b3cb-97242ba03531: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:20:21Z INFO [437/704] ed8a8a56-005d-4cd0-aaab-c0b840eea0cc: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:20:23Z INFO [438/704] ed9e4882-fe26-4054-ac21-7ddc7a259c70: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:20:26Z INFO [439/704] edacd5f9-a96a-4d74-83a6-fc889dfc594d: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:20:28Z INFO [440/704] edd2d6e5-63c3-45f3-bc7e-8df47588e169: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:20:31Z INFO [441/704] ede2877b-367d-4bbd-a93f-940fb6be336d: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:20:34Z INFO [442/704] edfc75e7-151c-4ec3-8efd-68465047fc07: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:20:35Z INFO [443/704] ee0a2055-3066-485f-9fb3-7d4bc282846c: valid; 1.0 s; peak memory 178 MiB.
+2026-12-07T08:20:37Z INFO [444/704] ee0e1aa8-62a5-40ac-bf88-5f3b8d0fbaf0: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:20:38Z INFO [445/704] ee11b787-d882-4a9f-b87f-f2f2b8e6ca89: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:20:39Z INFO [446/704] ee1d98d9-d487-4684-a116-3dbe457a7743: valid; 0.9 s; peak memory 178 MiB.
+2026-12-07T08:20:42Z INFO [447/704] ee246114-827b-4b6d-98b4-fba2b415f420: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:20:44Z INFO [448/704] ee248e29-7008-4177-98ff-5b6c6ee04c8a: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:20:45Z INFO [449/704] ee4750ab-3af0-489b-9899-07c063c63601: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:20:47Z INFO [450/704] ee48d3eb-e052-4930-9ff6-15e92b2a4909: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:20:48Z INFO [450/704] ee48d3eb-e052-4930-9ff6-15e92b2a4909: checkpointed 3450 new records.
+2026-12-07T08:20:50Z INFO [451/704] ee4f3d99-cb11-415a-b60d-d5d1a1b1669f: not valid; 1.9 s; peak memory 178 MiB.
+2026-12-07T08:20:50Z INFO [452/704] ee848852-ba50-4e20-a148-744073850495: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:20:53Z INFO [453/704] eea86022-1b80-43e6-8c8d-b50bf39a2cfc: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:20:55Z INFO [454/704] eee7731a-29f6-4f52-847f-8b96b43807a0: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:20:58Z INFO [455/704] ef0e2a56-a861-4537-bfb0-8e402c2aace2: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:21:00Z INFO [456/704] ef1abcc4-d4c9-4958-a6db-ae6b60d13967: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:21:03Z INFO [457/704] ef27b8a3-4bfd-42e1-bf95-a5d8026779f7: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:21:06Z INFO [458/704] ef462bc3-75ca-4986-9f08-10a85e706882: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:21:08Z INFO [459/704] ef4a782b-7ff3-41ca-b3ec-c9d07e48a827: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:21:11Z INFO [460/704] ef575d7b-cc10-48b0-8a38-1212d69ef7e8: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:21:13Z INFO [461/704] ef88fd87-0de2-4912-92fc-bd937b7771ff: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:21:16Z INFO [462/704] efa28384-8ba1-46dc-91c7-1ae6fd7ff9ef: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:21:19Z INFO [463/704] efa4a1b5-64f7-47a5-b3cc-eea76d44aa59: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:21:20Z INFO [464/704] efb44631-3428-4217-b0ae-b2608480a123: valid; 0.9 s; peak memory 178 MiB.
+2026-12-07T08:21:22Z INFO [465/704] efdf5007-da08-474c-8f19-c446600a69f4: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:21:25Z INFO [466/704] efe2b1f9-5918-4217-8aa8-0caf8e7ae176: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:21:27Z INFO [467/704] efe382fc-ccff-40d4-b236-cb9a6405f8d9: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:21:30Z INFO [468/704] eff26202-888e-4344-bc47-3eacbd2877c6: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:21:32Z INFO [469/704] eff3a5f4-c799-48f3-a92f-0c40ddef04bf: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:21:35Z INFO [470/704] eff83186-afbe-4b1b-b1c1-6721802093f9: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:21:37Z INFO [471/704] efffb871-4338-4894-8ad8-a036b89d83ae: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:21:40Z INFO [472/704] f0020714-1535-49b1-9e2d-95c1bd49171b: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:21:43Z INFO [473/704] f005cced-05ba-4f6e-9421-856bc16b51e8: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:21:45Z INFO [474/704] f008b75f-81ac-4d68-9824-c5ef2aa422d7: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:21:46Z INFO [475/704] f02fa9f4-196f-4138-b1d7-3c0425ecf57f: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:21:49Z INFO [476/704] f041d421-e1ef-406b-aed9-c674245f153a: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:21:50Z INFO [477/704] f052743e-d764-4e3c-b056-e9b6f2e06248: valid; 0.9 s; peak memory 178 MiB.
+2026-12-07T08:21:52Z INFO [478/704] f05e22d9-1cc4-4572-8077-94f623d80c63: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:21:55Z INFO [479/704] f06c2526-478d-4327-a8bb-9ad1e554253b: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:21:57Z INFO [480/704] f075bad2-de1d-4322-9448-0d91c0bd7882: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:22:00Z INFO [481/704] f084893c-69c4-4757-86be-0b47d57bc7fc: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:22:02Z INFO [482/704] f0982811-de1c-4a30-928c-b2a0853dc869: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:22:05Z INFO [483/704] f09f2ed8-dde7-4d3e-9104-f7199c3de8f6: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:22:07Z INFO [484/704] f0b26cd3-7bf1-4ab5-8792-bdc5e040f7af: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:22:10Z INFO [485/704] f0e778bc-96af-4ae7-9fcb-cd2f5a6071b1: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:22:13Z INFO [486/704] f0e9bad5-2145-4ceb-abfc-14f909348213: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:22:16Z INFO [487/704] f0fe2fd0-df21-4e48-8adf-42ef4f65c95c: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:22:18Z INFO [488/704] f1152114-4161-45ea-94cf-423df477da98: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:22:21Z INFO [489/704] f123819a-4dd4-4022-bb0e-f7380f2ddbc0: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:22:23Z INFO [490/704] f1538ccf-c54e-4dec-92b5-4056de977dad: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:22:26Z INFO [491/704] f16f2024-0f18-47b0-83e5-8aa13c77d1f4: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:22:29Z INFO [492/704] f19ef3ce-34bb-4249-a4a3-112dd0305f31: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:22:30Z INFO [493/704] f19f779a-a487-4a85-a81b-ca1510625f8b: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:22:32Z INFO [494/704] f1a64cac-17ae-45c0-b1f4-a4592ae599d6: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:22:35Z INFO [495/704] f1cac993-a4a7-467e-8732-d09f8f9b92b1: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:22:37Z INFO [496/704] f1ee8127-4c85-4d19-a34c-863e2562ed91: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:22:39Z INFO [497/704] f212fbcb-d334-462b-ad35-a924601a8a9a: not valid; 1.7 s; peak memory 178 MiB.
+2026-12-07T08:22:41Z INFO [498/704] f217342f-3547-4f4f-8d3e-04d52f14932f: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:22:44Z INFO [499/704] f2191421-abf4-4135-b914-1f278b6217a1: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:22:47Z INFO [500/704] f23cbf07-adaa-4507-a614-fc7d83435517: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:22:47Z INFO [500/704] f23cbf07-adaa-4507-a614-fc7d83435517: checkpointed 3500 new records.
+2026-12-07T08:22:50Z INFO [501/704] f25a1aaa-0b7f-479c-bcb8-6a787fbc51b7: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:22:52Z INFO [502/704] f25d31ba-e6f5-406f-8684-85e83a8c9e82: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:22:55Z INFO [503/704] f27f3a19-2bf3-4fbc-bf88-e8b4993e0063: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:22:55Z INFO [504/704] f27f8e2a-41af-41c0-a3b8-6f2fd87907aa: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:22:58Z INFO [505/704] f28cfdac-201f-4c58-834e-e255caf56dfb: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:00Z INFO [506/704] f2a78975-633d-488c-aa8c-5f63066bdf0c: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:23:03Z INFO [507/704] f2a85884-8269-4888-9e7b-148b7ca414e7: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:23:04Z INFO [508/704] f2afe114-17ca-456f-a9d4-00d357fea422: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:23:06Z INFO [509/704] f2c7e36e-08ec-4fa6-bf42-a6fb2458ccf0: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:23:07Z INFO [510/704] f2ed8a43-57d4-44f0-9689-079fd53ea109: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:23:09Z INFO [511/704] f303791e-a3f1-4bb1-a42d-8aaf401b2ddb: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:23:10Z INFO [512/704] f3305cae-7abc-4eca-be6f-61f6976e2b01: not valid; 0.6 s; peak memory 178 MiB.
+2026-12-07T08:23:12Z INFO [513/704] f3305df7-2db0-4ef4-a0e9-bc6b7e20b765: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:23:15Z INFO [514/704] f380feac-36a0-412a-860a-cc8457e4b467: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:23:17Z INFO [515/704] f382a36c-09c6-4e5c-8247-bf5913466536: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:23:20Z INFO [516/704] f3844919-e436-4b16-aabe-cf5724f3f6fa: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:23Z INFO [517/704] f3b160e4-d0dc-44be-b145-63ed5b6b0a66: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:23:23Z INFO [518/704] f3b55898-7e83-4ec8-b3c9-2f34d93bc42d: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:23:26Z INFO [519/704] f3d18aac-b3de-40b2-82a9-aae9751c189e: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:26Z WARNING f3f0e9ff-2de7-4eee-9433-1a8c0167b4a3: failed while opening the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-07T08:23:27Z INFO [521/704] f3faf451-4d3e-454a-8360-305d85c9ecbb: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:23:29Z INFO [522/704] f406be22-7ee8-48ba-ae45-755dba0712f4: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:23:32Z INFO [523/704] f4151787-eb89-45bb-ae09-34a8a3f06832: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:23:32Z INFO [524/704] f418a660-8348-4078-9e5d-d774bfec6099: valid; 0.5 s; peak memory 178 MiB.
+2026-12-07T08:23:35Z INFO [525/704] f4226d56-8f76-476d-bfdc-5dc6504334b3: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:23:37Z INFO [526/704] f4499e9b-1487-4831-8ed4-2013280c27c7: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:40Z INFO [527/704] f44dbe09-5f9f-4be5-a491-78ec6a0b48cb: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:42Z INFO [528/704] f452128f-c4b5-42b7-9c3f-46c1f9c4601e: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:45Z INFO [529/704] f4537135-0177-444c-ad1f-22ab06d82a37: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:47Z INFO [530/704] f4676ee9-a941-4ae9-a452-1df53a1c1e13: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:50Z INFO [531/704] f4677050-c4b6-4e4f-b27e-571da0e2cd7c: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:53Z INFO [532/704] f47880f2-1538-4a29-ac38-46bae1109501: not valid; 3.4 s; peak memory 178 MiB.
+2026-12-07T08:23:56Z INFO [533/704] f49139e2-d0ef-4a21-98b0-58bf341417a6: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:23:58Z INFO [534/704] f4934fdc-c75c-4e63-af3e-4821e8df0d8b: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:24:01Z INFO [535/704] f4af74f7-c677-4faa-91f7-1e95900c51c9: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:24:03Z INFO [536/704] f4b1f5ce-911a-4517-a04b-bea1c7c2acab: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:24:05Z INFO [537/704] f4c10569-6417-4864-8570-65c9c27df235: not valid; 2.1 s; peak memory 178 MiB.
+2026-12-07T08:24:07Z INFO [538/704] f4cc865b-f357-4b21-8b6d-cf68e6f281a6: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:24:10Z INFO [539/704] f4f70b31-ebc9-4ef6-bf0b-048e49ebdab4: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:24:12Z INFO [540/704] f4fe1bd4-7158-437d-86f0-d42861574b8d: not valid; 1.9 s; peak memory 178 MiB.
+2026-12-07T08:24:14Z INFO [541/704] f5041813-0962-4eb8-9247-314df5dfab9f: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:24:17Z INFO [542/704] f507a743-e3cc-4a18-8249-30ec0ddef951: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:24:19Z INFO [543/704] f510888d-0f0f-42ce-b317-bfaec178227f: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:24:22Z INFO [544/704] f53dafeb-0c87-4dc2-8d8b-0dad6a138724: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:24:25Z INFO [545/704] f552de50-0d25-439c-926e-91f40c70641c: not valid; 3.0 s; peak memory 178 MiB.
+2026-12-07T08:24:27Z INFO [546/704] f5564fac-cd01-460c-9c8b-9f460e04c674: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:24:29Z INFO [547/704] f56342e0-82b5-4b10-bd88-1ed122492d6d: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:24:32Z INFO [548/704] f5783215-0caf-4d6b-a6e6-cdc0667bf526: not valid; 3.0 s; peak memory 178 MiB.
+2026-12-07T08:24:35Z INFO [549/704] f57caf30-3eae-4705-bd93-b4fdeea344b5: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:24:37Z INFO [550/704] f57ee5de-3e99-40c6-a69f-930952d51977: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:24:37Z INFO [550/704] f57ee5de-3e99-40c6-a69f-930952d51977: checkpointed 3550 new records.
+2026-12-07T08:24:39Z INFO [551/704] f5854d87-5879-423f-814f-157b4b99f1e9: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:24:42Z INFO [552/704] f5969c69-d088-409c-9afa-b095f07e31ba: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:24:42Z INFO [553/704] f5bd1586-6e14-403b-9841-b8a7415e84d0: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:24:45Z INFO [554/704] f5c558b5-9756-4555-9dad-3f535f2c88f6: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:24:47Z INFO [555/704] f5d05f17-9bf2-48f3-88b5-2ff5e5573e97: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:24:50Z INFO [556/704] f5f9a051-2baa-416e-8de5-99cbde5b42d0: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:24:52Z INFO [557/704] f6003109-5a6a-4f7f-ac70-59bcac2d54ce: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:24:55Z INFO [558/704] f60f135a-427a-46ef-b01e-12adf968ab19: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:24:57Z INFO [559/704] f627fe7e-eb3e-49b9-81dc-f66a190c5dcd: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:25:00Z INFO [560/704] f63aadc7-b2d1-4e06-9f67-919965e5de76: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:25:00Z INFO [561/704] f63e489c-0e85-44b5-9835-83fc4a418739: valid; 0.9 s; peak memory 178 MiB.
+2026-12-07T08:25:03Z INFO [562/704] f63ec2cd-4f94-4695-98f3-7dac62087996: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:25:05Z INFO [563/704] f64d00e2-24f6-4eed-9ad7-186526fc8c04: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:25:08Z INFO [564/704] f657ac0a-7402-4bc8-a882-dbc03a08d5fa: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:25:10Z INFO [565/704] f663fbae-d5e5-47f6-9c88-65c6d2d9339e: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:25:12Z INFO [566/704] f66c0988-5a80-4b35-bd1c-93e44be6b39d: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:25:15Z INFO [567/704] f673422a-1c79-44b0-865d-0e2eabccf726: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:25:17Z INFO [568/704] f67c4856-025b-4448-8293-615a510dba07: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:25:20Z INFO [569/704] f6892656-0f55-4c81-a00e-edaf27d6139e: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:25:22Z INFO [570/704] f6a46daf-d997-46d9-8036-5aa9703f4f23: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:25:24Z INFO [571/704] f6b64fc5-6743-472c-aca4-71aa39a6bf40: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:25:27Z INFO [572/704] f6b9d347-211f-422d-8d34-203b54484e02: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:25:29Z INFO [573/704] f6ec9bb6-1e73-4eae-9495-47b03a06ce79: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:25:32Z INFO [574/704] f717afd7-2311-48f0-a036-3d02c63d3b94: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:25:34Z INFO [575/704] f71c4256-5179-478b-b36b-d551f5b77f0c: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:25:37Z INFO [576/704] f741374e-ed09-4a08-acc5-935ec0aabda5: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:25:39Z INFO [577/704] f757a608-e1b0-4599-9cb7-8353e480a885: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:25:42Z INFO [578/704] f761b81d-eb7c-4edd-92ec-76d3d802f0b3: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:25:44Z INFO [579/704] f76bffb7-e114-4121-9610-9d33dfc68c8f: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:25:45Z INFO [580/704] f76f8534-0b1f-43fa-a859-86d5b8f8c8ea: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:25:47Z INFO [581/704] f7736060-2c23-4198-be32-98aca6ec3dc6: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:25:50Z INFO [582/704] f7811895-3524-4ccb-9a58-3ff48e532425: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:25:52Z INFO [583/704] f786e94c-98d1-43f6-939a-0ff64e2eb845: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:25:54Z INFO [584/704] f787d4b6-f419-44b6-9659-bac1bf424b1e: not valid; 2.1 s; peak memory 178 MiB.
+2026-12-07T08:25:57Z INFO [585/704] f78b7bb5-70a7-42a8-adc3-cd710ae736df: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:26:00Z INFO [586/704] f7b0f5e8-81a7-426e-9967-1791b66306e5: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:26:02Z INFO [587/704] f7b45882-be55-4ffc-9b7e-eac1ebe87266: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:26:04Z INFO [588/704] f7b698ba-f173-4c21-9bde-c55d0ed11334: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:26:05Z INFO [589/704] f8272761-88cb-4383-8002-42ce4c0ff67a: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:26:05Z INFO [590/704] f82abf54-6d0a-4de6-920c-6bb6566fea72: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:26:08Z INFO [591/704] f83a3d69-cbc0-4f49-8115-7aff8e89484f: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:26:11Z INFO [592/704] f83dff07-30b5-438e-97e0-ad03b05ad91a: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:26:13Z INFO [593/704] f86188a8-0a3f-4d72-bc21-a3799bff7ece: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:26:15Z INFO [594/704] f865a754-b6dd-4548-9b5d-311550047552: not valid; 2.1 s; peak memory 178 MiB.
+2026-12-07T08:26:16Z INFO [595/704] f86f58fd-4d9e-4a23-8545-f2f688225364: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:26:18Z INFO [596/704] f873c5a6-a224-4a4b-aaac-6d7bc6b35389: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:26:19Z INFO [597/704] f8a89061-d851-4c53-9c40-2051130c19b7: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:26:20Z INFO [598/704] f8aef9ff-58b2-4fe8-9d37-1258d83dc803: valid; 0.6 s; peak memory 178 MiB.
+2026-12-07T08:26:22Z INFO [599/704] f8bc2d11-9b7c-428f-b224-0eca135e9133: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:26:25Z INFO [600/704] f8cce333-ff66-49e8-b7c5-b195efff145c: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:26:25Z INFO [600/704] f8cce333-ff66-49e8-b7c5-b195efff145c: checkpointed 3600 new records.
+2026-12-07T08:26:27Z INFO [601/704] f8d20d77-02a0-46f4-9bcd-92eeda7894b3: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:26:30Z INFO [602/704] f8d7d4b3-94ee-46eb-80c7-de39c069edce: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:26:32Z INFO [603/704] f8e06cb1-f934-4928-9d61-f0b5a2232508: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:26:35Z INFO [604/704] f9176235-c4c2-4671-bd54-73b157d3fd9b: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:26:37Z INFO [605/704] f931d82e-a2f8-4650-bd0f-1b62ed6d44d4: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:26:39Z INFO [606/704] f955e0fe-bf0d-457c-9b12-f84bb8729e03: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:26:41Z INFO [607/704] f9a79f60-bb7d-4267-806a-bfbfa67c3fe3: not valid; 1.5 s; peak memory 178 MiB.
+2026-12-07T08:26:44Z INFO [608/704] f9dae949-8ba5-48a3-a5c9-6153aab63cb7: not valid; 3.0 s; peak memory 178 MiB.
+2026-12-07T08:26:45Z INFO [609/704] f9f64db5-8de7-4e91-a15e-176d4e3ed687: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:26:47Z INFO [610/704] fa02df62-131f-476e-aba0-f0afc50eeb7e: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:26:50Z INFO [611/704] fa21b2ca-922c-42d3-a2ff-509533ac21d2: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:26:51Z INFO [612/704] fa2236dd-1043-4daa-bb9f-420ab865b774: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:26:53Z INFO [613/704] fa22dfc4-5f4b-407d-834a-570423dfcfaa: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:26:56Z INFO [614/704] fa2f4b0d-bc68-49fd-a211-6098a34b4103: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:26:58Z INFO [615/704] fa3e0d70-44da-40f2-bfe1-738116640c8c: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:27:00Z INFO [616/704] fa48ca41-1e7a-4c4f-a862-0f78019b61ee: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:27:03Z INFO [617/704] fa66a721-45bb-41a8-b812-c030ea9650cc: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:27:05Z INFO [618/704] fa695741-d484-4613-a989-047692d69679: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:27:08Z INFO [619/704] fa8f4a2a-7126-44d0-9679-d570dd3eb0a9: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:27:10Z INFO [620/704] fa963ec5-a479-4ad0-a90a-afaed37269bd: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:27:12Z INFO [621/704] fa97d195-a725-4aab-a46a-05bfa89d698f: not valid; 2.0 s; peak memory 178 MiB.
+2026-12-07T08:27:15Z INFO [622/704] faa20dae-528f-4896-9ab2-79d77aa55a4f: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:27:16Z INFO [623/704] facecea6-b790-47d5-93b9-45ac90b493fa: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:27:16Z INFO [624/704] fae0d21f-b606-486c-a740-ac9402352d9c: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:27:18Z INFO [625/704] faefc10e-dda9-443e-b5b9-72ea3e79bd32: not valid; 1.6 s; peak memory 178 MiB.
+2026-12-07T08:27:19Z INFO [626/704] fb11aedb-0f2f-4e99-b44f-abd53e5b9179: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:27:21Z INFO [627/704] fb25ce2b-c1c6-4eeb-8e4e-0f68ed990e67: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:27:24Z INFO [628/704] fb33a259-d2b4-4976-9e23-f85433cc9d7b: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:27:27Z INFO [629/704] fb37f987-47d3-4435-aaf0-dc419a385700: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:27:29Z INFO [630/704] fb6c9a66-e76f-442a-8d14-59ec75e64765: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:27:31Z INFO [631/704] fb77eb36-a770-417a-9241-f5cd3b2517d5: not valid; 2.0 s; peak memory 178 MiB.
+2026-12-07T08:27:34Z INFO [632/704] fb816d0b-b152-486b-9b03-bbb41f664ef2: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:27:36Z INFO [633/704] fb8c9adc-ee54-426e-91d5-a764a2e4f9ac: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:27:39Z INFO [634/704] fbd3985a-7cac-4116-a1ab-2130da1c3e66: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:27:41Z INFO [635/704] fbe2b2ae-891a-4b34-af63-b1ca20a9228d: not valid; 2.1 s; peak memory 178 MiB.
+2026-12-07T08:27:42Z INFO [636/704] fbea3d85-48eb-4591-8ef5-14e8f65a88ae: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:27:45Z INFO [637/704] fc0869be-6852-4c03-9c38-059c4138b074: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:27:47Z INFO [638/704] fc2c57e5-3c3d-48d5-b94c-c29a9d158b0f: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:27:49Z INFO [639/704] fc427f45-8900-44bd-ae5d-6e34919be678: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:27:52Z INFO [640/704] fc4c3a69-4321-4f66-8127-edeb26a73f62: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:27:54Z INFO [641/704] fc537c03-e9bb-4d3f-9fb1-6c5ffba95d97: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:27:55Z INFO [642/704] fc538ec0-d60a-4814-b49a-c9e80116b968: valid; 0.6 s; peak memory 178 MiB.
+2026-12-07T08:27:57Z INFO [643/704] fc693ecd-cbed-4e92-9190-b3e67859a19b: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:28:00Z INFO [644/704] fc6a2468-a456-4f22-95da-2d1dd9f8ecf7: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:28:02Z INFO [645/704] fc6b3b91-908c-4179-9888-0241a6ba0f18: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:28:04Z INFO [646/704] fc7344b3-e1bf-4f3d-a16b-38a9658b45ab: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:28:07Z INFO [647/704] fc76c4c0-9a5a-4198-b843-f4768bac9a87: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:28:09Z INFO [648/704] fc957ed4-3ffd-4108-9a88-851e511c7af5: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:28:10Z INFO [649/704] fcaaea9e-95d7-449c-9245-c41df57ee57f: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:28:13Z INFO [650/704] fcc3701a-7e7f-4d35-bcfd-438e2ddf80d7: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:28:13Z INFO [650/704] fcc3701a-7e7f-4d35-bcfd-438e2ddf80d7: checkpointed 3650 new records.
+2026-12-07T08:28:15Z INFO [651/704] fcd36a50-b1b3-451f-bd8c-761d60af0189: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:28:17Z INFO [652/704] fd10fbd9-01aa-46e2-96c1-b6d5ee76535b: not valid; 1.7 s; peak memory 178 MiB.
+2026-12-07T08:28:20Z INFO [653/704] fd1e1a83-f05d-4b09-b247-f3cee6d0d018: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:28:22Z INFO [654/704] fd2a72e8-1bde-45e6-8628-a486a8911b0d: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:28:24Z INFO [655/704] fd330e89-4ce9-41da-91f9-d7a906f87a5b: not valid; 2.1 s; peak memory 178 MiB.
+2026-12-07T08:28:26Z INFO [656/704] fd39bc28-b30f-4eaf-9c29-35c39f8f3904: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:28:29Z INFO [657/704] fd418296-63a2-424a-85a4-02510f8486ad: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:28:31Z INFO [658/704] fd5d222f-2ea3-407b-9ef7-629ad3c38a37: not valid; 2.1 s; peak memory 178 MiB.
+2026-12-07T08:28:33Z INFO [659/704] fd64783a-f2d7-405b-bc92-154fbddff2c8: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:28:36Z INFO [660/704] fd64e5d7-8d54-47c0-bd43-3740bdaa8549: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:28:38Z INFO [661/704] fd6cd8ef-c4f8-4d09-9739-76c1c6577f74: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:28:41Z INFO [662/704] fd7d9745-4915-4ea3-90a6-db9ba05d25ca: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:28:42Z INFO [663/704] fd86d82b-a6ea-478d-99d6-a34a08f0830b: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:28:42Z INFO [664/704] fd8c2aa7-63b7-49bb-9448-6f27d9dd9d17: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:28:45Z INFO [665/704] fda11ce2-22f5-4f4d-a442-dd27c49ea5c6: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:28:47Z INFO [666/704] fda2dcfa-738a-4375-b85f-879c6f11e3bf: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:28:49Z INFO [667/704] fda45116-f487-49db-bca5-8987c543cc7f: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:28:52Z INFO [668/704] fdb2fe8c-6993-425c-81ca-794366175188: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:28:54Z INFO [669/704] fde20134-5ea3-454e-a546-afed1a71d206: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:28:56Z INFO [670/704] fde7867e-5882-4035-89e2-c820f40191b4: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:28:59Z INFO [671/704] fdee1492-ab9b-4f84-96d1-65621beec762: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:29:01Z INFO [672/704] fdee3470-5517-4f12-a5f3-c97ce4c4e9ed: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:29:04Z INFO [673/704] fdefbd70-708f-4a5b-804b-ad9e8d0a64e3: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:29:06Z INFO [674/704] fe0c7724-d2a8-4fc6-9f39-eab845de4a0f: not valid; 2.3 s; peak memory 178 MiB.
+2026-12-07T08:29:09Z INFO [675/704] fe0cfd38-2c4e-46a0-b408-31a87b48695a: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:29:11Z INFO [676/704] fe39af68-530c-466b-84d2-605d9039789c: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:29:13Z INFO [677/704] fe459cb2-1624-43b7-a5a2-c7fe7c273971: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:29:16Z INFO [678/704] fe4cad1e-1748-462b-9cb9-201f6d3dd871: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:29:18Z INFO [679/704] fe654080-0bad-4615-b00e-9a71356d6fdd: not valid; 2.2 s; peak memory 178 MiB.
+2026-12-07T08:29:20Z INFO [680/704] fe66682e-aeee-4cca-89e4-5f8e5ef6d82e: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:29:23Z INFO [681/704] fe7644e9-c860-4e36-9cda-4b9c209beb21: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:29:25Z INFO [682/704] fe76a2fe-1867-4366-bb61-1e8f02adebbf: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:29:28Z INFO [683/704] febf8f8f-0a06-486f-b2d2-e9eef7e3b225: not valid; 2.9 s; peak memory 178 MiB.
+2026-12-07T08:29:31Z INFO [684/704] fecafc55-6b6c-4ffa-9557-24d578302938: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:29:31Z WARNING fed27353-52ab-437f-936c-a14f08f95c41: failed while opening the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-07T08:29:34Z INFO [686/704] fedeae64-8f7e-4a9f-af10-58df7def4d0e: not valid; 3.4 s; peak memory 178 MiB.
+2026-12-07T08:29:35Z INFO [687/704] feed5b8e-75d6-49d6-969f-e7278eed3059: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:29:36Z INFO [688/704] feefb7c9-48bb-4f91-b012-73a6598ac381: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:29:37Z INFO [689/704] fef6f88e-e2ca-41fa-992d-5eecbdaf1d65: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:29:39Z INFO [690/704] ff067112-b803-41d2-909e-4229dd02b74b: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:29:42Z INFO [691/704] ff218be8-724d-4f79-a7f0-9398bd161efc: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:29:44Z INFO [692/704] ff2449dc-7b79-44be-802e-e921c469209d: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:29:45Z INFO [693/704] ff2e145e-404e-4bd2-b25e-19eb32d85d98: not valid; 0.6 s; peak memory 178 MiB.
+2026-12-07T08:29:48Z INFO [694/704] ff2eadc3-333b-4ffd-8bd7-b52306db6146: not valid; 2.7 s; peak memory 178 MiB.
+2026-12-07T08:29:48Z INFO [695/704] ff556c56-02cf-4cd9-84a5-5aec404bdec2: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:29:51Z INFO [696/704] ff678998-8d2d-41b0-8c19-4845d263d2a6: not valid; 2.4 s; peak memory 178 MiB.
+2026-12-07T08:29:53Z INFO [697/704] ff72c35d-b747-47e2-bf5e-a062cbfad40b: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:29:56Z INFO [698/704] ff82ae67-ed2c-4f40-aa10-6ba5449e5394: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:29:58Z INFO [699/704] ff8a3e01-8dc0-4e45-af43-f9ae31107a09: not valid; 2.1 s; peak memory 178 MiB.
+2026-12-07T08:30:01Z INFO [700/704] ff8bf8a2-6e60-45ba-8005-7dee04737282: not valid; 2.5 s; peak memory 178 MiB.
+2026-12-07T08:30:01Z INFO [700/704] ff8bf8a2-6e60-45ba-8005-7dee04737282: checkpointed 3700 new records.
+2026-12-07T08:30:04Z INFO [701/704] ffaab7d9-a181-420d-8b9e-089de5d9bed1: not valid; 2.6 s; peak memory 178 MiB.
+2026-12-07T08:30:04Z INFO [702/704] fff27af9-1c8f-4856-b66a-e07e796c4b1a: valid; 0.8 s; peak memory 178 MiB.
+2026-12-07T08:30:07Z INFO [703/704] fff50762-24e9-420a-acb2-01921fa2f55e: not valid; 2.8 s; peak memory 178 MiB.
+2026-12-07T08:30:08Z INFO [704/704] ffff120e-b378-4f8a-a081-e41906f739ca: valid; 0.7 s; peak memory 178 MiB.
+2026-12-07T08:30:08Z INFO Wrote 3704 records to /tmp/derivatives/content_id_to_valid_nwb_file.zarr (701 new, 3 failed) in 26.9 min (peak memory 179 MiB).
+2026-12-07T08:30:08Z INFO Batch summary: considered=704 new=701 failed=3 left=0 stopped=none
