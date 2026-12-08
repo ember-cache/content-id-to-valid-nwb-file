@@ -1,0 +1,12 @@
+2026-12-08T12:20:53Z INFO Logging to /tmp/logs/update_2026-12-08T12-20-53Z.log.
+2026-12-08T12:20:53Z INFO Update content-id-to-valid-nwb-file (base directory /tmp).
+2026-12-08T12:20:55Z INFO Processing 7 items (3705 already recorded).
+2026-12-08T12:20:58Z INFO [1/7] 03d024fa-31f7-4a5e-8d5b-45eeb217bcfa: valid; 3.0 s; peak memory 118 MiB.
+2026-12-08T12:21:02Z INFO [2/7] 0cb21c02-3836-42bd-bef6-0e5f2ee00ba6: valid; 3.2 s; peak memory 118 MiB.
+2026-12-08T12:21:04Z INFO [3/7] 3e3d1599-bcfb-4e86-8843-847b8d6c8d10: valid; 2.8 s; peak memory 118 MiB.
+2026-12-08T12:21:08Z INFO [4/7] 76894f46-8500-494b-8d3d-4af1100dd5ca: valid; 3.1 s; peak memory 118 MiB.
+2026-12-08T12:21:11Z INFO [5/7] 892847a1-0184-42b9-9331-c13bb8fc5854: valid; 3.0 s; peak memory 118 MiB.
+2026-12-08T12:21:13Z INFO [6/7] 9a99bdc7-0c5a-460b-8cda-03eb90f8881c: valid; 2.8 s; peak memory 118 MiB.
+2026-12-08T12:21:16Z INFO [7/7] b1e27da1-f7e6-4f56-a38a-b5836fa6b60d: valid; 3.0 s; peak memory 118 MiB.
+2026-12-08T12:21:18Z INFO Wrote 3712 records to /tmp/derivatives/content_id_to_valid_nwb_file.zarr (7 new, 0 failed) in 0.3 min (peak memory 174 MiB).
+2026-12-08T12:21:18Z INFO Batch summary: considered=7 new=7 failed=0 left=0 stopped=none
