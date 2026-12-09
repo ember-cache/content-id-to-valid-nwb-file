@@ -1,0 +1,6 @@
+2026-12-09T00:18:00Z INFO Logging to /tmp/logs/update_2026-12-09T00-18-00Z.log.
+2026-12-09T00:18:00Z INFO Update content-id-to-valid-nwb-file (base directory /tmp).
+2026-12-09T00:18:02Z INFO Processing 1 items (3712 already recorded).
+2026-12-09T00:18:04Z INFO [1/1] 7bf03681-73f6-4911-b1b3-be5dda232b35: valid; 2.7 s; peak memory 116 MiB.
+2026-12-09T00:18:06Z INFO Wrote 3713 records to /tmp/derivatives/content_id_to_valid_nwb_file.zarr (1 new, 0 failed) in 0.0 min (peak memory 169 MiB).
+2026-12-09T00:18:06Z INFO Batch summary: considered=1 new=1 failed=0 left=0 stopped=none
