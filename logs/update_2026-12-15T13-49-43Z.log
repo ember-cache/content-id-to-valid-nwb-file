@@ -1,0 +1,24 @@
+2026-12-15T13:49:43Z INFO Logging to /tmp/logs/update_2026-12-15T13-49-43Z.log.
+2026-12-15T13:49:43Z INFO Update content-id-to-valid-nwb-file (base directory /tmp).
+2026-12-15T13:49:44Z INFO Processing 19 items (4813 already recorded).
+2026-12-15T13:49:47Z INFO [1/19] 01022fb9-b716-41f3-b2d6-3282bd5d51f0: valid; 2.6 s; peak memory 114 MiB.
+2026-12-15T13:49:50Z INFO [2/19] 047af8e0-ea24-4023-8292-ffd5a122d2c0: valid; 2.9 s; peak memory 114 MiB.
+2026-12-15T13:49:53Z INFO [3/19] 07ed3a88-bbf5-45e7-8ca5-b547f2a5ad06: valid; 3.1 s; peak memory 114 MiB.
+2026-12-15T13:49:56Z INFO [4/19] 177f7bd4-e26c-4ce9-88ad-637a4b3379dc: valid; 2.8 s; peak memory 114 MiB.
+2026-12-15T13:49:59Z INFO [5/19] 416d1003-8d7e-4303-8d1a-6c11ef30f22f: valid; 3.8 s; peak memory 114 MiB.
+2026-12-15T13:50:01Z INFO [6/19] 4872be4c-3ad7-4fc2-801d-1f4f04ba88e9: valid; 1.7 s; peak memory 114 MiB.
+2026-12-15T13:50:05Z INFO [7/19] 4a661c53-8c47-4d9a-9435-c1c386064f58: valid; 3.5 s; peak memory 114 MiB.
+2026-12-15T13:50:07Z INFO [8/19] 53f6f628-02a4-4581-a6c4-ac38a4e1306b: valid; 2.7 s; peak memory 114 MiB.
+2026-12-15T13:50:11Z INFO [9/19] 6664a314-8018-4338-a865-4ad7a2e86e56: valid; 3.1 s; peak memory 114 MiB.
+2026-12-15T13:50:14Z INFO [10/19] 7cfc6c13-878f-44df-bfea-ed8b2ef8755a: valid; 3.3 s; peak memory 114 MiB.
+2026-12-15T13:50:17Z INFO [11/19] 7e201683-d0c1-467f-b9de-7e75ce60d1c2: valid; 2.8 s; peak memory 114 MiB.
+2026-12-15T13:50:20Z INFO [12/19] a2efb77f-1d6a-4d77-a1a8-de91e97f94d4: valid; 3.5 s; peak memory 114 MiB.
+2026-12-15T13:50:24Z INFO [13/19] aed55c59-77c5-4b89-9372-24754332bf3a: valid; 3.8 s; peak memory 114 MiB.
+2026-12-15T13:50:27Z INFO [14/19] b07ddefb-9771-41ee-a755-82f4c23fa86a: valid; 2.7 s; peak memory 114 MiB.
+2026-12-15T13:50:31Z INFO [15/19] b85aa873-c4fc-4a7e-b630-197c93c1af89: valid; 3.9 s; peak memory 114 MiB.
+2026-12-15T13:50:33Z INFO [16/19] c0fb31e1-430a-492a-a436-299859ab5de4: valid; 2.7 s; peak memory 114 MiB.
+2026-12-15T13:50:36Z INFO [17/19] c1bc285c-3650-425b-9e76-96f745b2662b: valid; 2.6 s; peak memory 114 MiB.
+2026-12-15T13:50:39Z INFO [18/19] f594cc36-9943-45e8-b0fe-434b990b560b: valid; 3.5 s; peak memory 114 MiB.
+2026-12-15T13:50:43Z INFO [19/19] fc1515a1-d03f-4a3d-8e90-151bd2d76057: valid; 3.4 s; peak memory 114 MiB.
+2026-12-15T13:50:43Z INFO Wrote 4832 records to /tmp/derivatives/content_id_to_valid_nwb_file.zarr (19 new, 0 failed) in 1.0 min (peak memory 165 MiB).
+2026-12-15T13:50:43Z INFO Batch summary: considered=19 new=19 failed=0 left=0 stopped=none
