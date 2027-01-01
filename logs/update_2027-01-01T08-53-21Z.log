@@ -1,0 +1,5 @@
+2027-01-01T08:53:21Z INFO Logging to /tmp/logs/update_2027-01-01T08-53-21Z.log.
+2027-01-01T08:53:21Z INFO Update content-id-to-valid-nwb-file (base directory /tmp).
+2027-01-01T08:53:23Z INFO Processing 0 items (6042 already recorded).
+2027-01-01T08:53:23Z INFO Wrote 6042 records to /tmp/derivatives/content_id_to_valid_nwb_file.zarr (0 new, 0 failed) in 0.0 min (peak memory 170 MiB).
+2027-01-01T08:53:23Z INFO Batch summary: considered=0 new=0 failed=0 left=0 stopped=none
